@@ -1,0 +1,67 @@
+{
+  "features": {
+    "Absences_Non_Justifiees": {
+      "type": "int",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "display_name": "Absences non justifiées",
+      "help": "Nombre d'absences non justifiées ce trimestre"
+    },
+    "Pression_Arret_Etudes": {
+      "type": "bool",
+      "display_name": "Pression pour arrêter les études",
+      "options": ["Non", "Oui"]
+    },
+    "Travaille_Apres_Ecole": {
+      "type": "bool",
+      "display_name": "Travail après l'école",
+      "options": ["Non", "Oui"]
+    },
+    "Distance_Ecole_Km": {
+      "type": "float",
+      "min": 0.0,
+      "max": 50.0,
+      "step": 0.5,
+      "display_name": "Distance école (km)",
+      "suffix": " km"
+    },
+    "Taux_Presence": {
+      "type": "percentage",
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.1,
+      "display_name": "Taux de présence",
+      "suffix": "%"
+    },
+    "Moyenne_Generale": {
+      "type": "float",
+      "min": 0.0,
+      "max": 20.0,
+      "step": 0.1,
+      "display_name": "Moyenne générale",
+      "help": "Moyenne sur 20 ce trimestre"
+    },
+    "Niveau_Revenus": {
+      "type": "encoded_categorical",
+      "display_name": "Niveau de revenus",
+      "mapping": {
+        "Faible": 0,
+        "Moyen": 1,
+        "Élevé": 2
+      },
+      "values": ["Faible", "Moyen", "Élevé"],
+      "display": "select"
+    },
+    "Zone": {
+      "type": "encoded_categorical",
+      "display_name": "Zone géographique",
+      "mapping": {
+        "Rurale": 0,
+        "Urbaine": 1
+      },
+      "values": ["Rurale", "Urbaine"],
+      "display": "radio"
+    }
+  }
+}
